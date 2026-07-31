@@ -1,0 +1,14 @@
+C:\CPOO\POO\MiProyectoPersona\bin\Debug\net10.0\MiProyectoPersona.exe
+C:\CPOO\POO\MiProyectoPersona\bin\Debug\net10.0\MiProyectoPersona.deps.json
+C:\CPOO\POO\MiProyectoPersona\bin\Debug\net10.0\MiProyectoPersona.runtimeconfig.json
+C:\CPOO\POO\MiProyectoPersona\bin\Debug\net10.0\MiProyectoPersona.dll
+C:\CPOO\POO\MiProyectoPersona\bin\Debug\net10.0\MiProyectoPersona.pdb
+C:\CPOO\POO\MiProyectoPersona\obj\Debug\net10.0\MiProyectoPersona.GeneratedMSBuildEditorConfig.editorconfig
+C:\CPOO\POO\MiProyectoPersona\obj\Debug\net10.0\MiProyectoPersona.AssemblyInfoInputs.cache
+C:\CPOO\POO\MiProyectoPersona\obj\Debug\net10.0\MiProyectoPersona.AssemblyInfo.cs
+C:\CPOO\POO\MiProyectoPersona\obj\Debug\net10.0\MiProyectoPersona.csproj.CoreCompileInputs.cache
+C:\CPOO\POO\MiProyectoPersona\obj\Debug\net10.0\MiProyectoPersona.dll
+C:\CPOO\POO\MiProyectoPersona\obj\Debug\net10.0\refint\MiProyectoPersona.dll
+C:\CPOO\POO\MiProyectoPersona\obj\Debug\net10.0\MiProyectoPersona.pdb
+C:\CPOO\POO\MiProyectoPersona\obj\Debug\net10.0\MiProyectoPersona.genruntimeconfig.cache
+C:\CPOO\POO\MiProyectoPersona\obj\Debug\net10.0\ref\MiProyectoPersona.dll
